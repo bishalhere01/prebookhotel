@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-primary: #f6f4eb;
+  --color-secondary: #f2f0e6;
+  --color-accent: #3b281f; /* dark brown */
+  --color-accent-light: #523a2a;
+  --color-text-dark: #3b281f;
+  
+  /* Tag Colors from Design */
+  --color-tag-orange: #f2c299;
+  --color-tag-pink: #df9aa8;
+  --color-tag-purple: #c5c3e0;
+  --color-tag-beige: #d4bda8;
+  
+  --color-bg-purple: #cac8ff;
+  --color-bg-orange: #f2b58c;
+  --color-bg-beige: #d4baab;
+}
+
+@layer base {
+  body {
+    @apply bg-primary text-text-dark font-sans m-0 p-0;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
